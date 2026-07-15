@@ -25,8 +25,13 @@ Before running this project, ensure you have the following installed:
 
 ### 1. Clone the repository and install dependencies
 ```bash
-git clone <your-repo-url>
-cd sorinva-test
+# Using HTTPS
+git clone https://github.com/talentnestinnovations/Abeni-Assessment.git
+
+# Or using SSH
+git clone git@github.com:talentnestinnovations/Abeni-Assessment.git
+
+cd Abeni-Assessment
 npm install
 ```
 
